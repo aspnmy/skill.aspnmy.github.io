@@ -16322,7 +16322,7 @@ MIT License
 <!-- clawhub-sync-start -->
 ## ClawHub (Skill Registry)
 
-Latest commit: `cff8c50`
+Latest commit: `39f8bb7`
 
 ### Packages
 
